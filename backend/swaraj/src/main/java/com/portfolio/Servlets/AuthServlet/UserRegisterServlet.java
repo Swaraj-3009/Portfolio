@@ -1,4 +1,4 @@
-package com.portfolio.Servlets.UserServlet;
+package com.portfolio.Servlets.AuthServlet;
 
 import java.io.IOException;
 import java.io.PrintWriter;
